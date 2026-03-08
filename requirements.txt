@@ -1,0 +1,5 @@
+vllm
+transformers
+pandas
+pyarrow
+numpy
